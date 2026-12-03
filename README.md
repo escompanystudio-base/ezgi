@@ -7,6 +7,15 @@ istemcisi) kardeş projesidir; Spotify web oynatıcısını kendi penceresinde a
 - Ücretsiz Spotify hesabıyla çalışır; reklamları engellemeye ve sızanları atlatmaya çalışır.
 - Tüm eklentiler **Ayarlar** penceresinden (`Ctrl+,`) açılıp kapatılır. Arayüz Türkçe ve İngilizce.
 
+<p align="center">
+  <img src="docs/screenshots/demo.gif" width="760" alt="Ezgi: Spotify ana sayfası, popüler şarkılar ve albüm sayfası">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/kesfet.jpg" width="420" alt="Ana sayfa: popüler radyolar ve listeler">
+  <img src="docs/screenshots/album.jpg" width="420" alt="Albüm sayfası">
+</p>
+
 ## Çalıştırma
 
 ```powershell
