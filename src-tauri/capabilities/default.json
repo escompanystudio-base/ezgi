@@ -1,0 +1,32 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Yerel pencereler (ayarlar, mini oynatıcı) ve open.spotify.com için IPC izni",
+  "windows": ["main", "settings", "miniplayer"],
+  "remote": {
+    "urls": ["https://open.spotify.com/*", "https://open.spotify.com"]
+  },
+  "permissions": [
+    "core:default",
+    "core:window:allow-start-dragging",
+    "notification:default",
+    "dialog:default",
+    "opener:default",
+    "allow-player-update",
+    "allow-page-response",
+    "allow-nav-update",
+    "allow-get-catalog",
+    "allow-get-config",
+    "allow-get-player-state",
+    "allow-set-plugin",
+    "allow-set-general",
+    "allow-plugin-action",
+    "allow-player-command",
+    "allow-window-action",
+    "allow-fetch-text",
+    "allow-open-external",
+    "allow-together-status",
+    "allow-together-suggest",
+    "allow-get-i18n"
+  ]
+}
